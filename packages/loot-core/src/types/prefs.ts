@@ -6,10 +6,12 @@ export type FeatureFlag =
   | 'currency'
   | 'crossoverReport'
   | 'plugins'
-  | 'forceReload';
+  | 'forceReload'
+  | 'budgetViews';
 
 /**
  * Cross-device preferences. These sync across devices when they are changed.
+ * Note: Values are stored as JSON strings in the database and need to be parsed.
  */
 export type SyncedPrefs = Partial<
   Record<
@@ -24,6 +26,8 @@ export type SyncedPrefs = Partial<
     | 'currencySpaceBetweenAmountAndSymbol'
     | 'defaultCurrencyCode'
     | 'plugins'
+    | 'budget.budgetViewMap'
+    | 'budget.customBudgetViews'
     | `show-account-${string}-net-worth-chart`
     | `side-nav.show-balance-history-${string}`
     | `show-balances-${string}`
