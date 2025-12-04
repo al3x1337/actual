@@ -25,11 +25,13 @@ import { evalArithmetic } from 'loot-core/shared/arithmetic';
 import * as monthUtils from 'loot-core/shared/months';
 import { integerToCurrency, amountToInteger } from 'loot-core/shared/util';
 
-import { type CategoryGroupMonthProps, type CategoryMonthProps } from '..';
-
 import { BalanceMenu } from './BalanceMenu';
 import { BudgetMenu } from './BudgetMenu';
 
+import {
+  type CategoryGroupMonthProps,
+  type CategoryMonthProps,
+} from '@desktop-client/components/budget';
 import { BalanceWithCarryover } from '@desktop-client/components/budget/BalanceWithCarryover';
 import { makeAmountGrey } from '@desktop-client/components/budget/util';
 import {
